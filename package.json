@@ -2,6 +2,9 @@
   "name": "kindavod",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -33,7 +36,7 @@
   },
   "devDependencies": {
     "@tanstack/eslint-plugin-query": "^5.35.6",
-    "@types/node": "^20.12.11",
+    "@types/node": "^22",
     "@types/react": "^18.3.2",
     "@types/react-dom": "^18",
     "autoprefixer": "^10.4.19",
